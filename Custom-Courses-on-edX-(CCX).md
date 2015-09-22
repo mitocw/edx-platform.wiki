@@ -19,8 +19,8 @@ CCX is a tool that allows designated people (coaches) to:
 ## Status
 
 * MVP re-released to edge.edx.org
-* collecting feedback from pilots to determine requirements for next phase
-* we have satisfied all of edX's requirements for general release on edx.org, except load testing
+* we have satisfied all of edX's requirements for general release on edx.org
+* Writing spec for CCX v2
 
 ## Blockers
 
