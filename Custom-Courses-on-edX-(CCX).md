@@ -26,6 +26,6 @@ CCX is a tool that allows designated people (coaches) to:
 
 * none
 
-## Potential Blockers
+<!-- ## Potential Blockers
 
-* load testing
+* none -->
