@@ -21,6 +21,7 @@ CCX is a tool that allows designated people (coaches) to:
 
 * released to edx.org in August
 * analytics still not available
+* various bug fixes and feature enhancements in process
 * Writing spec for CCX v2
 
 ## Blockers
