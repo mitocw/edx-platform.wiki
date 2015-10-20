@@ -8,6 +8,12 @@ Situated annotations (tied to a particular spot in a document, video, or audio -
 * [Initial spec from Prof. Mahan](https://docs.google.com/document/d/1nh2fhqlBAz_hNgW3tn_ewBU1Oi70GqB3aYeiom_VW00/edit?usp=sharing)
 * [Invision designs](https://invis.io/Q64MC5EKR)
 
+## Status
+
+* Developing video annotations prototype built on existing edX services
+  * evaluating Student Notes API for annotation store
+  * evaluating Discussion API for comments
+
 ## Prior art in edX
 
 * [edX "Annotation Problem"](http://edx.readthedocs.org/projects/edx-partner-course-staff/en/latest/exercises_tools/annotation.html)
@@ -29,12 +35,4 @@ Situated annotations (tied to a particular spot in a document, video, or audio -
 * W3C Annotation spec
 * HyperStudio (MIT)
 * NB (MIT)
-
-## Status
-
-* Developing video annotations prototype built on existing edX services
-  * evaluating Student Notes API for annotation store
-  * evaluating Discussion API for comments
-
-
 
