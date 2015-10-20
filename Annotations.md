@@ -8,11 +8,16 @@ Situated annotations (tied to a particular spot in a document, video, or audio -
 * [Initial spec from Prof. Mahan](https://docs.google.com/document/d/1nh2fhqlBAz_hNgW3tn_ewBU1Oi70GqB3aYeiom_VW00/edit?usp=sharing)
 * [Invision designs](https://invis.io/Q64MC5EKR)
 
-Background Resources:
-* Annotable XModule (course author shares annotations with students)
-* "Harvard Annotations" (students share annotations with each other)
+## Background Resources:
+
+* Annotatable XModule (course author shares annotations with students)
+* "Harvard Annotations" on edX (students share annotations with each other)
 * edX Student Notes (private student annotations)
 * TheAnnotator
 * W3C Annotation spec
+* HyperStudio (MIT)
+* NB (MIT)
+
+
 
 
