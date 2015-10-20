@@ -8,17 +8,29 @@ Situated annotations (tied to a particular spot in a document, video, or audio -
 * [Initial spec from Prof. Mahan](https://docs.google.com/document/d/1nh2fhqlBAz_hNgW3tn_ewBU1Oi70GqB3aYeiom_VW00/edit?usp=sharing)
 * [Invision designs](https://invis.io/Q64MC5EKR)
 
-## Background Resources:
+## Prior art in edX
 
-* Annotatable XModule (course author shares annotations with students)
-* "Harvard Annotations" on edX (students share annotations with each other)
-* edX Student Notes (private student annotations)
+* [edX "Annotation Problem"](http://edx.readthedocs.org/projects/edx-partner-course-staff/en/latest/exercises_tools/annotation.html)
+  * course author shares annotations with students
+* ["Harvard Annotations" on edX](http://annotation.chs.harvard.edu/)
+  * students share annotations with each other and instructor
+  * allows annotations on text, image and video
+  * Harvard moving away from this towards an LTI solution (needs link)
+  * uses grails-based annotation store CATCHA
+* [edX Student Notes](http://edx.readthedocs.org/projects/open-edx-building-and-running-a-course/en/named-release-birch/exercises_tools/student_notes.html)
+  * private student annotations
+  * limited to annotating text only
+  * annotation tool is screenreader- and keyboard-accessible
+  * uses custom [edx-notes-api](https://github.com/edx/edx-notes-api) for annotation store
+
+## Other prior art
+
 * TheAnnotator
 * W3C Annotation spec
 * HyperStudio (MIT)
 * NB (MIT)
 
-## Status:
+## Status
 
 * Developing video annotations prototype built on existing edX services
   * evaluating Student Notes API for annotation store
