@@ -30,7 +30,7 @@ Situated annotations (tied to a particular spot in a document, video, or audio -
   * uses custom [edx-notes-api](https://github.com/edx/edx-notes-api) for annotation store
 
 ## Other prior art
-* [An overview of other efforts](http://slides.jamiefolsom.com/annotation/)
+* <a href="http://slides.jamiefolsom.com/annotation/" target="_blank">An overview of other efforts</a>
 * TheAnnotator
 * W3C Annotation spec
 * HyperStudio (MIT)
