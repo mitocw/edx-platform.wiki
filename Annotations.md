@@ -18,6 +18,11 @@ Situated annotations (tied to a particular spot in a document, video, or audio -
 * HyperStudio (MIT)
 * NB (MIT)
 
+## Status:
+
+* Developing video annotations prototype built on existing edX services
+  * evaluating Student Notes API for annotation store
+  * evaluating Discussion API for comments
 
 
 
