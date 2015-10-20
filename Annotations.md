@@ -1,6 +1,6 @@
 ## Description
 
-(needs description)
+Situated annotations (tied to a particular spot in a document, video, or audio -- more generally, in a resource)
 
 ## Project Details
 
