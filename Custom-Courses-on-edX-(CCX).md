@@ -15,6 +15,10 @@ CCX is a tool that allows designated people (coaches) to:
 * [Screencast](https://drive.google.com/file/d/0Bz1CjyN78w-RUUNwbmFLS2Y3emc/view?usp=sharing) or https://goo.gl/Dynqpi (updated 6/16)
 * no unique repository, as this feature is part of edx-platform.
 * [GitHub issues](https://github.com/mitocw/edx-platform/labels/CCX)
+  * In Progress (xx)
+  * Ready for work (xx)
+  * Need Product input (xx)
+  * Recently closed (xx)
 * [Test Plan](https://openedx.atlassian.net/wiki/display/OPEN/CCX+Test+Plan)
 
 ## Status
