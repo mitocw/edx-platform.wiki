@@ -4,7 +4,8 @@ CCX is a tool that allows designated people (coaches) to:
 
 * Be able to adjust start and dues dates for each course element.
 * Select a subset of materials from the MOOC.
-* Invite and administer a small group of students, including viewing and downloading grades. 
+* Invite and administer a small group of students, including viewing and downloading grades.
+* It is integrated with the CCX Connector and the MIT Teachers Portal, to provide a catalog of courses available for licensing.  
 
 ## Project Details
 
@@ -26,7 +27,7 @@ CCX is a tool that allows designated people (coaches) to:
 * released to edx.org in August
 * analytics still not available
 * various bug fixes and feature enhancements in process
-* Writing spec for CCX v2
+* Starting work on Phase 2, which includes the CCX Connector and the MIT Teachers Portal
 
 ## Blockers
 
