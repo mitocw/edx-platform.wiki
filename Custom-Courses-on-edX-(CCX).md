@@ -26,10 +26,10 @@ CCX is integrated with the CCX Connector and the MIT Teachers Portal, to provide
 
 ## Status
 
-* released to edx.org in August
-* analytics still not available
+* released to edx.org in August, 2015
+* CCX tracking data is part of data packages delivered to partners, as of March
 * various bug fixes and feature enhancements in process
-* Starting work on Phase 2, which includes the CCX Connector and the MIT Teachers Portal
+* Stared work on Phase 2, which includes the MIT Teachers Portal
 
 ## Blockers
 
