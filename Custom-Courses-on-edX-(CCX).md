@@ -22,6 +22,7 @@ CCX is integrated with the CCX Connector and the MIT Teachers Portal, to provide
   * [Need Product decision](https://github.com/mitocw/edx-platform/issues?utf8=%E2%9C%93&q=label%3ACCX+is%3Aissue+is%3Aopen+-label%3Aready+-label%3A%22in+progress%22) (16)
   * [Recently closed](https://github.com/mitocw/edx-platform/issues?utf8=%E2%9C%93&q=label%3ACCX+is%3Aissue+is%3Aclosed) (18)
 * [Test Plan](https://openedx.atlassian.net/wiki/display/OPEN/CCX+Test+Plan)
+* [Security Overview](https://goo.gl/8gEwgr) (for edX security audit team)
 
 ## Status
 
